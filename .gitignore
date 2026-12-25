@@ -10,3 +10,4 @@ build/libs/*
 !build/libs/*.jar
 
 /bin/
+/run-gametest/

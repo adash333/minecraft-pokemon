@@ -24,6 +24,7 @@ import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 
 public final class ClientSetup {
     private static final int PLATINUM_TINT = 0xE2EEFF;
+    private static final int IRIDIUM_TINT = 0x929AA8;
 
     public static void register(IEventBus modBus) {
         modBus.addListener(ClientSetup::clientSetup);
@@ -75,6 +76,11 @@ public final class ClientSetup {
         event.register((stack, layer) -> layer == 0 ? PLATINUM_TINT : -1,
                 ModItems.PLATINUM_SWORD.get(), ModItems.PLATINUM_HELMET.get(), ModItems.PLATINUM_CHESTPLATE.get(),
                 ModItems.PLATINUM_LEGGINGS.get(), ModItems.PLATINUM_BOOTS.get());
+        event.register((stack, layer) -> layer == 0 ? IRIDIUM_TINT : -1,
+                ModItems.IRIDIUM_INGOT.get(), ModItems.IRIDIUM_SWORD.get(), ModItems.IRIDIUM_PICKAXE.get(),
+                ModItems.IRIDIUM_AXE.get(), ModItems.IRIDIUM_SHOVEL.get(), ModItems.IRIDIUM_HOE.get(),
+                ModItems.IRIDIUM_HELMET.get(), ModItems.IRIDIUM_CHESTPLATE.get(),
+                ModItems.IRIDIUM_LEGGINGS.get(), ModItems.IRIDIUM_BOOTS.get());
     }
 
     private ClientSetup() {

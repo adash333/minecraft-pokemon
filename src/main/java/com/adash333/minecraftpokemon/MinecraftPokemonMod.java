@@ -58,12 +58,27 @@ public class MinecraftPokemonMod {
             event.accept(ModItems.PLATINUM_CHESTPLATE);
             event.accept(ModItems.PLATINUM_LEGGINGS);
             event.accept(ModItems.PLATINUM_BOOTS);
+            event.accept(ModItems.IRIDIUM_SWORD);
+            event.accept(ModItems.IRIDIUM_AXE);
+            event.accept(ModItems.IRIDIUM_MACE);
+            event.accept(ModItems.IRIDIUM_HELMET);
+            event.accept(ModItems.IRIDIUM_CHESTPLATE);
+            event.accept(ModItems.IRIDIUM_LEGGINGS);
+            event.accept(ModItems.IRIDIUM_BOOTS);
         }
         if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
             event.accept(ModItems.PLATINUM_INGOT);
             event.accept(ModItems.IRIDIUM_INGOT);
+            event.accept(ModItems.RAW_IRIDIUM);
+        }
+        if (event.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
+            event.accept(ModBlocks.IRIDIUM_ORE);
         }
         if (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
+            event.accept(ModItems.IRIDIUM_PICKAXE);
+            event.accept(ModItems.IRIDIUM_AXE);
+            event.accept(ModItems.IRIDIUM_SHOVEL);
+            event.accept(ModItems.IRIDIUM_HOE);
             event.accept(ModItems.MONSTER_BALL);
             event.accept(ModItems.PEACH_BERRY);
             event.accept(ModItems.RAINBOW_MANGO);

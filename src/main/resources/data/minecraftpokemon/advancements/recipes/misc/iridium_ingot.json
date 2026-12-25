@@ -1,13 +1,13 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_platinum_ingot": {
+    "has_raw_iridium": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
         "items": [
           {
             "items": [
-              "minecraftpokemon:platinum_ingot"
+              "minecraftpokemon:raw_iridium"
             ]
           }
         ]
@@ -22,7 +22,7 @@
   },
   "requirements": [
     [
-      "has_platinum_ingot",
+      "has_raw_iridium",
       "has_the_recipe"
     ]
   ],

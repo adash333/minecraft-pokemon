@@ -3,6 +3,9 @@ package com.adash333.minecraftpokemon.registry;
 import com.adash333.minecraftpokemon.MinecraftPokemonMod;
 import com.adash333.minecraftpokemon.item.DrinkItem;
 import com.adash333.minecraftpokemon.item.FirearmItem;
+import com.adash333.minecraftpokemon.item.IridiumIngotItem;
+import com.adash333.minecraftpokemon.item.IridiumEquipment;
+import com.adash333.minecraftpokemon.item.IridiumMaceItem;
 import com.adash333.minecraftpokemon.item.MonsterBallItem;
 import com.adash333.minecraftpokemon.item.NipponMaruItem;
 import com.adash333.minecraftpokemon.item.PeachBerryItem;
@@ -131,8 +134,18 @@ public final class ModItems {
             () -> platinumArmor(ArmorItem.Type.BOOTS));
     public static final RegistryObject<Item> PLATINUM_INGOT = ITEMS.register("platinum_ingot",
             () -> new Item(new Item.Properties().fireResistant()));
-    public static final RegistryObject<Item> IRIDIUM_INGOT = ITEMS.register("iridium_ingot",
-            () -> new Item(new Item.Properties().fireResistant()));
+    public static final RegistryObject<Item> IRIDIUM_INGOT = ITEMS.register("iridium_ingot", IridiumIngotItem::new);
+    public static final RegistryObject<Item> RAW_IRIDIUM = ITEMS.register("raw_iridium", () -> new Item(new Item.Properties()));
+    public static final RegistryObject<Item> IRIDIUM_SWORD = ITEMS.register("iridium_sword", IridiumEquipment.Sword::new);
+    public static final RegistryObject<Item> IRIDIUM_PICKAXE = ITEMS.register("iridium_pickaxe", IridiumEquipment.Pickaxe::new);
+    public static final RegistryObject<Item> IRIDIUM_AXE = ITEMS.register("iridium_axe", IridiumEquipment.Axe::new);
+    public static final RegistryObject<Item> IRIDIUM_SHOVEL = ITEMS.register("iridium_shovel", IridiumEquipment.Shovel::new);
+    public static final RegistryObject<Item> IRIDIUM_HOE = ITEMS.register("iridium_hoe", IridiumEquipment.Hoe::new);
+    public static final RegistryObject<Item> IRIDIUM_MACE = ITEMS.register("iridium_mace", IridiumMaceItem::new);
+    public static final RegistryObject<Item> IRIDIUM_HELMET = ITEMS.register("iridium_helmet", () -> new IridiumEquipment.Armor(ArmorItem.Type.HELMET));
+    public static final RegistryObject<Item> IRIDIUM_CHESTPLATE = ITEMS.register("iridium_chestplate", () -> new IridiumEquipment.Armor(ArmorItem.Type.CHESTPLATE));
+    public static final RegistryObject<Item> IRIDIUM_LEGGINGS = ITEMS.register("iridium_leggings", () -> new IridiumEquipment.Armor(ArmorItem.Type.LEGGINGS));
+    public static final RegistryObject<Item> IRIDIUM_BOOTS = ITEMS.register("iridium_boots", () -> new IridiumEquipment.Armor(ArmorItem.Type.BOOTS));
 
     private static ArmorItem platinumArmor(ArmorItem.Type type) {
         return new ArmorItem(PlatinumMaterial.PLATINUM, type, new Item.Properties().fireResistant());

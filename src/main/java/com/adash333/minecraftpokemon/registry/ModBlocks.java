@@ -8,6 +8,7 @@ import com.adash333.minecraftpokemon.block.VendingMachineBlock;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.DropExperienceBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
@@ -18,6 +19,11 @@ import net.minecraftforge.registries.RegistryObject;
 public final class ModBlocks {
     public static final DeferredRegister<Block> BLOCKS =
             DeferredRegister.create(ForgeRegistries.BLOCKS, MinecraftPokemonMod.MOD_ID);
+
+    public static final RegistryObject<Block> IRIDIUM_ORE = BLOCKS.register("iridium_ore",
+            () -> new DropExperienceBlock(BlockBehaviour.Properties.copy(Blocks.DIAMOND_ORE)));
+    public static final RegistryObject<Item> IRIDIUM_ORE_ITEM = ModItems.ITEMS.register("iridium_ore",
+            () -> new BlockItem(IRIDIUM_ORE.get(), new Item.Properties()));
 
     public static final RegistryObject<Block> BALL_GACHA = BLOCKS.register("ball_gacha",
             () -> new GachaBlock(BlockBehaviour.Properties.of()
