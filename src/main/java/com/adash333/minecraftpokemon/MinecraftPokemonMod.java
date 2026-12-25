@@ -61,6 +61,7 @@ public class MinecraftPokemonMod {
         }
         if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
             event.accept(ModItems.PLATINUM_INGOT);
+            event.accept(ModItems.IRIDIUM_INGOT);
         }
         if (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
             event.accept(ModItems.MONSTER_BALL);

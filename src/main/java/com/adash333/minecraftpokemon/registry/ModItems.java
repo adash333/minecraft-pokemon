@@ -131,6 +131,8 @@ public final class ModItems {
             () -> platinumArmor(ArmorItem.Type.BOOTS));
     public static final RegistryObject<Item> PLATINUM_INGOT = ITEMS.register("platinum_ingot",
             () -> new Item(new Item.Properties().fireResistant()));
+    public static final RegistryObject<Item> IRIDIUM_INGOT = ITEMS.register("iridium_ingot",
+            () -> new Item(new Item.Properties().fireResistant()));
 
     private static ArmorItem platinumArmor(ArmorItem.Type type) {
         return new ArmorItem(PlatinumMaterial.PLATINUM, type, new Item.Properties().fireResistant());
